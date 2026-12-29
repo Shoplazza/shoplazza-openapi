@@ -1431,13 +1431,13 @@
         "type": "apiKey",
         "in": "header",
         "name": "access-token",
-        "x-default": "WPMSdB6M8Cpum4X1GoMYOKZpiESd8d2x7dZW8d79ZeQ"
+        "x-default": "YOUR_ACCESS_TOKEN"
       },
       "apikey-header-access-token": {
         "type": "apiKey",
         "in": "header",
         "name": "access-token",
-        "x-default": "WPMSdB6M8Cpum4X1GoMYOKZpiESd8d2x7dZW8d79ZeQ"
+        "x-default": "YOUR_ACCESS_TOKEN"
       }
     }
   },
